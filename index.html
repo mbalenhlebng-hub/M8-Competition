@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BMW M8</title>
+    <style>
+      body {
+        min-height: 100vh;
+        background: linear-gradient(to bottom, #0a1a2f, #000000);
+      }
+
+      h1 {
+        display: block;
+        text-align: center;
+        font-size: 120px;
+        margin-bottom: 10px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+        color: blanchedalmond;
+        padding-bottom: 20px;
+      }
+      hr {
+        border: 2px solid blanchedalmond;
+      }
+      h2 {
+        display: block;
+        text-align: center;
+        margin-bottom: 70px;
+        margin-top: 15px;
+        font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+          "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+        color: dimgray;
+      }
+      .cars {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+      .cars img {
+        width: 300px;
+        object-fit: cover;
+        border-radius: 15px;
+        transition: transform 0.4s ease;
+        box-shadow: 0.4s ease;
+      }
+      .cars img:hover {
+        transform: scale(1.1);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+        border: 2px solid rgb(9, 30, 43);
+      }
+
+      p {
+        text-align: center;
+        color: blanchedalmond;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+        margin-top: 30px;
+      }
+
+      small {
+        display: block;
+        text-align: center;
+        font-size: 15px;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+        color: dimgray;
+      }
+
+      button {
+        display: block;
+        margin: 20px auto;
+        border-radius: 15px;
+        font-size: medium;
+        color: blanchedalmond;
+        border: 1px solid blanchedalmond;
+        font-weight: bold;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+          Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+          sans-serif;
+        background: #000000;
+      }
+
+      button:hover {
+        cursor: pointer;
+        background: blanchedalmond;
+        color: #000000;
+      }
+
+      span {
+        color: rgb(248, 243, 236);
+        font-family: monospace;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>BMW</h1>
+    <hr />
+    <h2>M8 COMPETITION</h2>
+
+    <div class="cars">
+      <a
+        href="https://www.bmw.co.za/en/all-models/m-series/m8-convertible/showroom/bmw-m8-convertible-overview.html#:~:text=Driving%20dynamics%20and%20design%20features,a%20sporty%20and%20exclusive%20atmosphere."
+        target="_blank"
+      >
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/176/957/original/bmw-m8-convertible-onepager-sd-bmw-individual-01.jpg?1767272856"
+          alt="BMW M8 Convertible"
+          width="100%"
+          height="auto"
+      /></a>
+      <a
+        href="https://www.bmw.co.za/en/all-models/m-series/m8-coupe/showroom/bmw-m8-coupe-overview.html#:~:text=The%20BMW%20M8%20Competition%20Coup%C3%A9%20combines%20pure%20M%20genes%20with,Read%20more"
+        target="_blank"
+      >
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/176/958/original/bmw-m8-coupe-onepager-sd-bmw-individual-01.jpg?1767272883"
+          alt="BMW M8 Coupe"
+          width="100%"
+          height="auto"
+      /></a>
+      <a
+        href="https://www.bmw.co.za/en/all-models/m-series/m8-gran-coupe/showroom/bmw-m8-gran-coupe-overview.html#:~:text=Driving%20dynamics%20and%20design%20features,well%20as%20a%20striking%20presence."
+        target="_blank"
+      >
+        <img
+          src="https://s3.amazonaws.com/shecodesio-production/uploads/files/000/176/959/original/bmw-m8-gran-coupe-onepager-sd-bmw-individual-01.jpg?1767272904"
+          alt="BMW M8 Gran Coupe"
+          width="100%"
+          height="auto"
+      /></a>
+    </div>
+
+    <p>
+      The BMW M8 Competition is a high-performance luxury sports car, available
+      as a <strong>Convertible, Coupe, or Gran Coupe.</strong> <br />It features
+      a powerful 4.4L TwinPower Turbo V8 engine (around 617 hp/460 kW), M xDrive
+      all-wheel drive, and <em>advanced motorsport-derived dynamics</em> for
+      exhilirating speed and handling, blending opulent interiors with
+      track-ready capability.
+    </p>
+
+    <small>Click car for more info</small>
+
+    <button>Order Online</button>
+
+    <span> Coded by Mbali Bhengu </span>
+    <script>
+      function order() {
+        let body = prompt(
+          "Choose your M8 body style: Coupe, Convertible, or Gran Coupe"
+        );
+        body = body.trim().toLowerCase();
+        let name = prompt("What is your name?");
+        let h2 = document.querySelector("h2");
+
+        if (body === "coupe" || body === "convertible" || body === "gran coupe")
+          alert("Noted!");
+
+        if (
+          body === "coupe" ||
+          body === "convertible" ||
+          body === "gran coupe"
+        ) {
+          h2.innerHTML = "The " + body + " is a great choice, " + name + "!";
+        } else {
+          h2.innerHTML = "Sorry, " + name + ", we don't have that";
+        }
+      }
+      let onlineButton = document.querySelector("button");
+      onlineButton.addEventListener("click", order);
+    </script>
+  </body>
+</html>
